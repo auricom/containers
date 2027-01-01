@@ -24,6 +24,7 @@ RUN \
         curl \
         exiftool \
         git \
+        jq \
         openssh \
         openssl \
         python3
