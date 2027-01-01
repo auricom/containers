@@ -21,7 +21,7 @@ func TestToolbox(t *testing.T) {
 	commands := []struct{ command, output string }{
 		{"bash --version", "GNU bash"}, {"curl --version", "curl"},
 		{"exiftool -ver", ""}, {"git --version", "git version"},
-		{"openssl version", "OpenSSL"}, {"mise --version", ""}, {"gum --version", ""},
+		{"jq --version", "jq-"}, {"openssl version", "OpenSSL"}, {"mise --version", ""}, {"gum --version", ""},
 		{"age --version", ""}, {"fd --version", ""}, {"gh --version", "gh version"},
 		{"kubectl version --client", ""}, {"python --version", "Python 3"},
 		{"rclone --version", "rclone"}, {"uv --version", ""},
